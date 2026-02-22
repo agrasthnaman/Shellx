@@ -1,0 +1,45 @@
+version: '3.8'
+
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: shellx-backend
+    ports:
+      - "8080:8080"
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock  # Docker Desktop
+      # - /Users/${USER}/.rd/docker.sock:/var/run/docker.sock  # Rancher Desktop (macOS)
+      - ./backend:/app
+    environment:
+      - SERVER_HOST=0.0.0.0
+      - SERVER_PORT=8080
+      - DOCKER_HOST=unix:///var/run/docker.sock
+      - SESSION_TIMEOUT=5m
+      - MAX_SESSIONS_PER_IP=10
+    networks:
+      - shellx-network
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: shellx-frontend
+    ports:
+      - "5173:5173"
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+    environment:
+      - VITE_API_URL=http://localhost:8080
+    depends_on:
+      - backend
+    networks:
+      - shellx-network
+    restart: unless-stopped
+
+networks:
+  shellx-network:
+    driver: bridge

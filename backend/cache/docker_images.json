@@ -1,0 +1,521 @@
+{
+  "images": {
+    "almalinux-almalinux-8": {
+      "name": "AlmaLinux 8",
+      "description": "DEPRECATION NOTICE: This image is deprecated in favor of the official AlmaLinux OS Docker Image.",
+      "tags": [
+        "8",
+        "enterprise"
+      ],
+      "size": 76614513,
+      "icon": "🏢",
+      "category": "enterprise",
+      "last_updated": "2021-06-27T16:32:13.129486Z"
+    },
+    "almalinux-almalinux-latest": {
+      "name": "AlmaLinux latest",
+      "description": "DEPRECATION NOTICE: This image is deprecated in favor of the official AlmaLinux OS Docker Image.",
+      "tags": [
+        "latest",
+        "enterprise"
+      ],
+      "size": 76614513,
+      "icon": "🏢",
+      "category": "enterprise",
+      "last_updated": "2021-06-27T16:28:31.39531Z"
+    },
+    "alpine-3.23": {
+      "name": "Alpine Linux 3.23",
+      "description": "A minimal Docker image based on Alpine Linux with a complete package index and only 5 MB in size!",
+      "tags": [
+        "3.23",
+        "lightweight"
+      ],
+      "size": 3861821,
+      "icon": "🏔️",
+      "category": "lightweight",
+      "last_updated": "2026-01-28T04:26:31.353872Z"
+    },
+    "alpine-3.23.3": {
+      "name": "Alpine Linux 3.23.3",
+      "description": "A minimal Docker image based on Alpine Linux with a complete package index and only 5 MB in size!",
+      "tags": [
+        "3.23.3",
+        "lightweight"
+      ],
+      "size": 3861821,
+      "icon": "🏔️",
+      "category": "lightweight",
+      "last_updated": "2026-01-28T04:26:34.445467Z"
+    },
+    "alpine-latest": {
+      "name": "Alpine Linux latest",
+      "description": "A minimal Docker image based on Alpine Linux with a complete package index and only 5 MB in size!",
+      "tags": [
+        "latest",
+        "lightweight"
+      ],
+      "size": 3861821,
+      "icon": "🏔️",
+      "category": "lightweight",
+      "last_updated": "2026-01-28T04:26:40.648978Z"
+    },
+    "archlinux-latest": {
+      "name": "Arch Linux latest",
+      "description": "Arch Linux is a simple, lightweight Linux distribution aimed for flexibility.",
+      "tags": [
+        "latest",
+        "specialized"
+      ],
+      "size": 128266383,
+      "icon": "🏛️",
+      "category": "specialized",
+      "last_updated": "2026-02-17T20:48:18.949995Z"
+    },
+    "busybox-1.37-musl": {
+      "name": "BusyBox 1.37-musl",
+      "description": "Busybox base image.",
+      "tags": [
+        "1.37-musl",
+        "lightweight"
+      ],
+      "size": 871010,
+      "icon": "📦",
+      "category": "lightweight",
+      "last_updated": "2026-02-03T09:57:37.433093Z"
+    },
+    "busybox-1.37.0-musl": {
+      "name": "BusyBox 1.37.0-musl",
+      "description": "Busybox base image.",
+      "tags": [
+        "1.37.0-musl",
+        "lightweight"
+      ],
+      "size": 871010,
+      "icon": "📦",
+      "category": "lightweight",
+      "last_updated": "2026-02-03T09:57:44.158145Z"
+    },
+    "busybox-latest": {
+      "name": "BusyBox latest",
+      "description": "Busybox base image.",
+      "tags": [
+        "latest",
+        "lightweight"
+      ],
+      "size": 2211656,
+      "icon": "📦",
+      "category": "lightweight",
+      "last_updated": "2026-02-03T03:58:16.655136Z"
+    },
+    "debian-13.3": {
+      "name": "Debian 13.3",
+      "description": "Debian is a Linux distribution that's composed entirely of free and open-source software.",
+      "tags": [
+        "13.3",
+        "popular"
+      ],
+      "size": 49292952,
+      "icon": "🌀",
+      "category": "popular",
+      "last_updated": "2026-02-03T10:23:28.169338Z"
+    },
+    "debian-13.3-slim": {
+      "name": "Debian 13.3-slim",
+      "description": "Debian is a Linux distribution that's composed entirely of free and open-source software.",
+      "tags": [
+        "13.3-slim",
+        "popular"
+      ],
+      "size": 29778596,
+      "icon": "🌀",
+      "category": "popular",
+      "last_updated": "2026-02-03T10:23:31.209075Z"
+    },
+    "debian-latest": {
+      "name": "Debian latest",
+      "description": "Debian is a Linux distribution that's composed entirely of free and open-source software.",
+      "tags": [
+        "latest",
+        "popular"
+      ],
+      "size": 49292952,
+      "icon": "🌀",
+      "category": "popular",
+      "last_updated": "2026-02-03T10:24:08.184127Z"
+    },
+    "fedora-44": {
+      "name": "Fedora 44",
+      "description": "Official Docker builds of Fedora",
+      "tags": [
+        "44",
+        "enterprise"
+      ],
+      "size": 68127900,
+      "icon": "🎩",
+      "category": "enterprise",
+      "last_updated": "2026-02-10T02:05:20.061431Z"
+    },
+    "fedora-45": {
+      "name": "Fedora 45",
+      "description": "Official Docker builds of Fedora",
+      "tags": [
+        "45",
+        "enterprise"
+      ],
+      "size": 68149082,
+      "icon": "🎩",
+      "category": "enterprise",
+      "last_updated": "2026-02-10T02:05:24.727191Z"
+    },
+    "fedora-latest": {
+      "name": "Fedora latest",
+      "description": "Official Docker builds of Fedora",
+      "tags": [
+        "latest",
+        "enterprise"
+      ],
+      "size": 67410284,
+      "icon": "🎩",
+      "category": "enterprise",
+      "last_updated": "2026-02-10T02:05:27.085888Z"
+    },
+    "golang-1.26.0-windowsservercore-ltsc2022": {
+      "name": "Go 1.26.0-windowsservercore-ltsc2022",
+      "description": "Go (golang) is a general purpose, higher-level, imperative programming language.",
+      "tags": [
+        "1.26.0-windowsservercore-ltsc2022",
+        "development"
+      ],
+      "size": 1984151002,
+      "icon": "🔷",
+      "category": "development",
+      "last_updated": "2026-02-11T00:24:07.061557Z"
+    },
+    "golang-1.26.0-windowsservercore-ltsc2025": {
+      "name": "Go 1.26.0-windowsservercore-ltsc2025",
+      "description": "Go (golang) is a general purpose, higher-level, imperative programming language.",
+      "tags": [
+        "1.26.0-windowsservercore-ltsc2025",
+        "development"
+      ],
+      "size": 2086135039,
+      "icon": "🔷",
+      "category": "development",
+      "last_updated": "2026-02-11T00:24:08.671264Z"
+    },
+    "golang-latest": {
+      "name": "Go latest",
+      "description": "Go (golang) is a general purpose, higher-level, imperative programming language.",
+      "tags": [
+        "latest",
+        "development"
+      ],
+      "size": 312030533,
+      "icon": "🔷",
+      "category": "development",
+      "last_updated": "2026-02-11T00:24:16.539192Z"
+    },
+    "nixos-nix-2.33.3": {
+      "name": "NixOS 2.33.3",
+      "description": "The Nix package manager.",
+      "tags": [
+        "2.33.3",
+        "specialized"
+      ],
+      "size": 144985010,
+      "icon": "❄️",
+      "category": "specialized",
+      "last_updated": "2026-02-17T09:08:31.338636Z"
+    },
+    "nixos-nix-2.33.3-arm64": {
+      "name": "NixOS 2.33.3-arm64",
+      "description": "The Nix package manager.",
+      "tags": [
+        "2.33.3-arm64",
+        "specialized"
+      ],
+      "size": 145739694,
+      "icon": "❄️",
+      "category": "specialized",
+      "last_updated": "2026-02-17T09:08:27.003181Z"
+    },
+    "nixos-nix-latest": {
+      "name": "NixOS latest",
+      "description": "The Nix package manager.",
+      "tags": [
+        "latest",
+        "specialized"
+      ],
+      "size": 144985010,
+      "icon": "❄️",
+      "category": "specialized",
+      "last_updated": "2026-02-17T09:08:32.755242Z"
+    },
+    "node-25.6.1-alpine3.23": {
+      "name": "Node.js 25.6.1-alpine3.23",
+      "description": "Node.js is a JavaScript-based platform for server-side and networking applications.",
+      "tags": [
+        "25.6.1-alpine3.23",
+        "development"
+      ],
+      "size": 59428744,
+      "icon": "💚",
+      "category": "development",
+      "last_updated": "2026-02-12T19:40:20.759281Z"
+    },
+    "node-alpine": {
+      "name": "Node.js alpine",
+      "description": "Node.js is a JavaScript-based platform for server-side and networking applications.",
+      "tags": [
+        "alpine",
+        "development"
+      ],
+      "size": 59428744,
+      "icon": "💚",
+      "category": "development",
+      "last_updated": "2026-02-12T19:40:27.921231Z"
+    },
+    "node-latest": {
+      "name": "Node.js latest",
+      "description": "Node.js is a JavaScript-based platform for server-side and networking applications.",
+      "tags": [
+        "latest",
+        "development"
+      ],
+      "size": 407034988,
+      "icon": "💚",
+      "category": "development",
+      "last_updated": "2026-02-12T01:44:11.485328Z"
+    },
+    "openjdk-27-ea-nanoserver": {
+      "name": "OpenJDK 27-ea-nanoserver",
+      "description": "Pre-release / non-production builds of OpenJDK",
+      "tags": [
+        "27-ea-nanoserver",
+        "development"
+      ],
+      "size": 423895148,
+      "icon": "☕",
+      "category": "development",
+      "last_updated": "2026-02-21T05:24:04.996892Z"
+    },
+    "openjdk-27-ea-nanoserver-ltsc2022": {
+      "name": "OpenJDK 27-ea-nanoserver-ltsc2022",
+      "description": "Pre-release / non-production builds of OpenJDK",
+      "tags": [
+        "27-ea-nanoserver-ltsc2022",
+        "development"
+      ],
+      "size": 351338772,
+      "icon": "☕",
+      "category": "development",
+      "last_updated": "2026-02-21T05:24:06.674497Z"
+    },
+    "openjdk-27-ea-nanoserver-ltsc2025": {
+      "name": "OpenJDK 27-ea-nanoserver-ltsc2025",
+      "description": "Pre-release / non-production builds of OpenJDK",
+      "tags": [
+        "27-ea-nanoserver-ltsc2025",
+        "development"
+      ],
+      "size": 423895148,
+      "icon": "☕",
+      "category": "development",
+      "last_updated": "2026-02-21T05:24:08.292437Z"
+    },
+    "python-3.15-rc-slim": {
+      "name": "Python 3.15-rc-slim",
+      "description": "Python is an interpreted, interactive, object-oriented, open-source programming language.",
+      "tags": [
+        "3.15-rc-slim",
+        "development"
+      ],
+      "size": 43786094,
+      "icon": "🐍",
+      "category": "development",
+      "last_updated": "2026-02-12T07:08:39.86831Z"
+    },
+    "python-3.15-rc-slim-trixie": {
+      "name": "Python 3.15-rc-slim-trixie",
+      "description": "Python is an interpreted, interactive, object-oriented, open-source programming language.",
+      "tags": [
+        "3.15-rc-slim-trixie",
+        "development"
+      ],
+      "size": 43786094,
+      "icon": "🐍",
+      "category": "development",
+      "last_updated": "2026-02-12T07:08:44.25477Z"
+    },
+    "python-latest": {
+      "name": "Python latest",
+      "description": "Python is an interpreted, interactive, object-oriented, open-source programming language.",
+      "tags": [
+        "latest",
+        "development"
+      ],
+      "size": 414209829,
+      "icon": "🐍",
+      "category": "development",
+      "last_updated": "2026-02-11T01:09:58.341665Z"
+    },
+    "rockylinux-rockylinux-10-ubi-init": {
+      "name": "Rocky Linux 10-ubi-init",
+      "description": "",
+      "tags": [
+        "10-ubi-init",
+        "enterprise"
+      ],
+      "size": 103059309,
+      "icon": "⛰️",
+      "category": "enterprise",
+      "last_updated": "2026-02-22T01:38:38.795849Z"
+    },
+    "rockylinux-rockylinux-10-ubi-micro": {
+      "name": "Rocky Linux 10-ubi-micro",
+      "description": "",
+      "tags": [
+        "10-ubi-micro",
+        "enterprise"
+      ],
+      "size": 7657577,
+      "icon": "⛰️",
+      "category": "enterprise",
+      "last_updated": "2026-02-22T01:40:48.300622Z"
+    },
+    "rockylinux-rockylinux-9-ubi-init": {
+      "name": "Rocky Linux 9-ubi-init",
+      "description": "",
+      "tags": [
+        "9-ubi-init",
+        "enterprise"
+      ],
+      "size": 100135570,
+      "icon": "⛰️",
+      "category": "enterprise",
+      "last_updated": "2026-02-22T01:38:20.914462Z"
+    },
+    "ruby-3.2.10": {
+      "name": "Ruby 3.2.10",
+      "description": "Ruby is a dynamic, reflective, object-oriented, general-purpose, open-source programming language.",
+      "tags": [
+        "3.2.10",
+        "development"
+      ],
+      "size": 415086162,
+      "icon": "💎",
+      "category": "development",
+      "last_updated": "2026-02-09T12:57:41.369967Z"
+    },
+    "ruby-3.2.10-trixie": {
+      "name": "Ruby 3.2.10-trixie",
+      "description": "Ruby is a dynamic, reflective, object-oriented, general-purpose, open-source programming language.",
+      "tags": [
+        "3.2.10-trixie",
+        "development"
+      ],
+      "size": 415086162,
+      "icon": "💎",
+      "category": "development",
+      "last_updated": "2026-02-09T12:57:52.850975Z"
+    },
+    "ruby-latest": {
+      "name": "Ruby latest",
+      "description": "Ruby is a dynamic, reflective, object-oriented, general-purpose, open-source programming language.",
+      "tags": [
+        "latest",
+        "development"
+      ],
+      "size": 428389147,
+      "icon": "💎",
+      "category": "development",
+      "last_updated": "2026-02-09T06:59:23.97916Z"
+    },
+    "rust-1.93.1-trixie": {
+      "name": "Rust 1.93.1-trixie",
+      "description": "Rust is a systems programming language focused on safety, speed, and concurrency.",
+      "tags": [
+        "1.93.1-trixie",
+        "development"
+      ],
+      "size": 592793198,
+      "icon": "🦀",
+      "category": "development",
+      "last_updated": "2026-02-13T21:45:08.151553Z"
+    },
+    "rust-latest": {
+      "name": "Rust latest",
+      "description": "Rust is a systems programming language focused on safety, speed, and concurrency.",
+      "tags": [
+        "latest",
+        "development"
+      ],
+      "size": 592793198,
+      "icon": "🦀",
+      "category": "development",
+      "last_updated": "2026-02-13T21:45:15.618133Z"
+    },
+    "rust-slim": {
+      "name": "Rust slim",
+      "description": "Rust is a systems programming language focused on safety, speed, and concurrency.",
+      "tags": [
+        "slim",
+        "development"
+      ],
+      "size": 319290505,
+      "icon": "🦀",
+      "category": "development",
+      "last_updated": "2026-02-13T21:45:18.618685Z"
+    },
+    "ubuntu-26.04": {
+      "name": "Ubuntu 26.04",
+      "description": "Ubuntu is a Debian-based Linux operating system based on free software.",
+      "tags": [
+        "26.04",
+        "popular"
+      ],
+      "size": 33675624,
+      "icon": "🐧",
+      "category": "popular",
+      "last_updated": "2026-02-18T00:04:23.87631Z"
+    },
+    "ubuntu-jammy": {
+      "name": "Ubuntu jammy",
+      "description": "Ubuntu is a Debian-based Linux operating system based on free software.",
+      "tags": [
+        "jammy",
+        "popular"
+      ],
+      "size": 29537366,
+      "icon": "🐧",
+      "category": "popular",
+      "last_updated": "2026-02-18T00:04:29.168808Z"
+    },
+    "ubuntu-latest": {
+      "name": "Ubuntu latest",
+      "description": "Ubuntu is a Debian-based Linux operating system based on free software.",
+      "tags": [
+        "latest",
+        "popular"
+      ],
+      "size": 29727611,
+      "icon": "🐧",
+      "category": "popular",
+      "last_updated": "2026-02-18T00:04:34.463355Z"
+    },
+    "ubuntu-noble": {
+      "name": "Ubuntu noble",
+      "description": "Ubuntu is a Debian-based Linux operating system based on free software.",
+      "tags": [
+        "noble",
+        "popular"
+      ],
+      "size": 29727611,
+      "icon": "🐧",
+      "category": "popular",
+      "last_updated": "2026-02-18T00:04:37.11294Z"
+    }
+  },
+  "last_updated": "2026-02-22T14:23:23.797447+05:30"
+}
